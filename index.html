@@ -1,322 +1,174 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta name="google-site-verification" content="google255f8d3ec2706206" />
-        <meta name="robots" content="index, follow">
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="IA para empresas, substitua processos manuais" />
-        <meta name="author" content="" />
-        <title>Robôs e IAs para empresas</title>
-        <!-- Favicon-->
-        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-        <!-- Bootstrap Icons-->
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
-        <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Merriweather+Sans:400,700" rel="stylesheet" />
-        <link href="https://fonts.googleapis.com/css?family=Merriweather:400,300,300italic,400italic,700,700italic" rel="stylesheet" type="text/css" />
-        <!-- SimpleLightbox plugin CSS-->
-        <link href="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.css" rel="stylesheet" />
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="css/styles.css" rel="stylesheet" />
-    </head>
-    <body id="page-top">
-        <!-- Navigation-->
-        <nav class="navbar navbar-expand-lg navbar-light fixed-top py-3" id="mainNav">
-            <div class="container px-4 px-lg-5">
-                <a class="navbar-brand" href="#page-top">Home</a>
-                
-           
-                <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-                <div class="collapse navbar-collapse" id="navbarResponsive">
-                    <ul class="navbar-nav ms-auto my-2 my-lg-0">
-                        <li class="nav-item"><a class="nav-link" href="#about">O que fazemos</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#services">Robôs</a></li>
-                        <!--<lii class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>-->
-                        <li class="nav-item"><a class="nav-link" href="#contact">Contato</a></li>
-                    </ul>
-                </div>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SuaMarca ERP - Sistema de Gestão de Varejo Simplificado</title>
+  <script src="https://tailwindcss.com"></script>
+  <script src="https://unpkg.com"></script>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+    }
+    .gradient-text {
+      background: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-600 selection:text-white">
+
+  <!-- NAVBAR -->
+  <header class="fixed top-0 w-full z-50 glass-nav border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-blue-600/20">
+          S
+        </div>
+        <span class="font-bold text-xl tracking-tight text-slate-900">SuaMarca<span class="text-blue-600">.</span></span>
+      </a>
+
+      <!-- Menu Desktop -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="#solucoes" class="hover:text-blue-600 transition">Soluções</a>
+        <a href="#segmentos" class="hover:text-blue-600 transition">Segmentos</a>
+        <a href="#mobile" class="hover:text-blue-600 transition">App Mobile</a>
+        <a href="#depoimentos" class="hover:text-blue-600 transition">Clientes</a>
+        <a href="#blog" class="hover:text-blue-600 transition">Blog</a>
+      </nav>
+
+      <!-- Botões de Ação -->
+      <div class="hidden md:flex items-center gap-4">
+        <a href="#login" class="text-sm font-semibold text-slate-700 hover:text-blue-600 transition px-3 py-2">
+          Entrar
+        </a>
+        <a href="#cadastro" class="text-sm font-semibold bg-blue-600 hover:bg-blue-700 text-white px-5 py-2.5 rounded-xl shadow-md shadow-blue-600/20 transition">
+          Baixar Grátis
+        </a>
+      </div>
+
+      <!-- Botão Mobile -->
+      <button id="menu-btn" class="md:hidden p-2 text-slate-600 hover:text-slate-900">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3">
+      <a href="#solucoes" class="block py-2 text-base font-medium text-slate-700">Soluções</a>
+      <a href="#segmentos" class="block py-2 text-base font-medium text-slate-700">Segmentos</a>
+      <a href="#mobile" class="block py-2 text-base font-medium text-slate-700">App Mobile</a>
+      <a href="#depoimentos" class="block py-2 text-base font-medium text-slate-700">Clientes</a>
+      <div class="pt-4 flex flex-col gap-2">
+        <a href="#login" class="w-full text-center py-2.5 border border-slate-300 rounded-xl font-semibold text-slate-700">Entrar</a>
+        <a href="#cadastro" class="w-full text-center py-2.5 bg-blue-600 text-white rounded-xl font-semibold">Baixar Grátis</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden relative">
+    <!-- Decoração de fundo -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[1000px] h-[500px] bg-blue-100/50 rounded-full blur-3xl -z-10"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <!-- Badge de Novidade -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-semibold mb-8">
+        <span class="px-2 py-0.5 rounded-full bg-blue-600 text-white text-[10px] uppercase tracking-wider">Novo</span>
+        <span>Integração nativa com Shopee e Mercado Livre</span>
+        <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+      </div>
+
+      <!-- Headline -->
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 max-w-4xl mx-auto leading-[1.15]">
+        Gestão de verdade, <br class="hidden sm:block">
+        <span class="gradient-text">com IA no piloto automático.</span>
+      </h1>
+
+      <!-- Subheadline -->
+      <p class="mt-6 text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed">
+        O sistema de gestão completo para controlar vendas, estoque e financeiro sem a complexidade dos softwares tradicionais.
+      </p>
+
+      <!-- Botões CTA -->
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#cadastro" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-base shadow-xl shadow-blue-600/25 transition flex items-center justify-center gap-2">
+          Começar agora grátis
+          <i data-lucide="chevron-right" class="w-5 h-5"></i>
+        </a>
+        <a href="#demo" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-white hover:bg-slate-50 text-slate-800 font-semibold text-base border border-slate-200 shadow-sm transition flex items-center justify-center gap-2">
+          <i data-lucide="calendar" class="w-5 h-5 text-blue-600"></i>
+          Agendar demonstração
+        </a>
+      </div>
+
+      <!-- Micro-copy de confiança -->
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-6 text-xs font-medium text-slate-500">
+        <span class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500"></i> Sem cartão de crédito</span>
+        <span class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500"></i> Teste grátis por 14 dias</span>
+        <span class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500"></i> Implantação em menos de 24h</span>
+      </div>
+
+      <!-- Mockup do Dashboard -->
+      <div class="mt-16 max-w-5xl mx-auto">
+        <div class="rounded-2xl bg-slate-900 p-2 sm:p-4 shadow-2xl border border-slate-800">
+          <div class="rounded-xl bg-slate-50 overflow-hidden border border-slate-200">
+            <!-- Barra superior simulada do sistema -->
+            <div class="bg-white border-b border-slate-200 px-4 py-3 flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <div class="w-3 h-3 rounded-full bg-red-400"></div>
+                <div class="w-3 h-3 rounded-full bg-amber-400"></div>
+                <div class="w-3 h-3 rounded-full bg-emerald-400"></div>
+              </div>
+              <span class="text-xs font-medium text-slate-400">://suamarca.com.br/dashboard</span>
+              <div class="w-12"></div>
             </div>
-        </nav>
-        <!-- Masthead-->
-        <header class="masthead">
-            <div class="container px-4 px-lg-5 h-100">
-                <div class="row gx-4 gx-lg-5 h-100 align-items-center justify-content-center text-center">
-                    <div class="col-lg-8 align-self-end">
-                        <h1 class="text-white font-weight-bold">Intellect - IA para empresas</h1>
-                        <hr class="divider" />
-                        <!--<h3 class="text-white font-weight-bold">Substitua processos manuais por Inteligencia Artificial.</h3>-->
-                        
-                    </div>
-                    <div class="col-lg-8 align-self-baseline">
-                        <p class="text-white-75 mb-5">Substitua processos manuais por Inteligência Artificial.</p>
-                        <a class="btn btn-primary btn-xl" href="#about">Saiba mais...</a>
-                    </div>
+            <!-- Conteúdo simulado do Dashboard -->
+            <div class="p-6 sm:p-8 text-left grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
+                <span class="text-xs font-semibold text-slate-400 uppercase">Faturamento Hoje</span>
+                <div class="mt-2 flex items-baseline justify-between">
+                  <span class="text-2xl font-bold text-slate-900">R$ 14.850,00</span>
+                  <span class="text-xs font-semibold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full">+18.4%</span>
                 </div>
-            </div>
-        </header>
-        <!-- About-->
-        <section class="page-section bg-primary" id="about">
-            <div class="container px-4 px-lg-5">
-                <div class="row gx-4 gx-lg-5 justify-content-center">
-                    <div class="col-lg-8 text-center">
-                        <h2 class="text-white mt-0">Potencializamos seu Negócio com Inteligência Artificial e robôs personalizados.</h2>
-                        <hr class="divider divider-light" />
-                        <p class="text-white-75 mb-4">Vivemos a era da automação e da inteligência artificial, em que processos manuais estão sendo substituídos por soluções mais rápidas e eficientes, transformando profundamente a forma como trabalhamos.</p>
-                        <a class="btn btn-light btn-xl" href="#services">Veja o que oferecemos</a>
-                    </div>
+              </div>
+              <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
+                <span class="text-xs font-semibold text-slate-400 uppercase">Notas Emitidas (NFC-e)</span>
+                <div class="mt-2 flex items-baseline justify-between">
+                  <span class="text-2xl font-bold text-slate-900">342 notas</span>
+                  <span class="text-xs font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full">100% Autorizadas</span>
                 </div>
-            </div>
-        </section>
-        <!-- Services-->
-       <section class="page-section" id="services">
-            <div class="container px-4 px-lg-5">
-                <h2 class="text-center mt-0">Robôs treinados com IA</h2>
-                <hr class="divider" />
-                <div class="row gx-4 gx-lg-5 justify-content-center">
-                    <!-- Serviço 1 -->
-                    <div class="col-lg-4 col-md-6 text-center">
-                        <div class="mt-5">
-                            <div class="mb-2"><i class="bi-laptop fs-1 text-primary"></i> <i class="bi-phone fs-1 text-primary"></i></div>
-                            <h3 class="h4 mb-2">ChatAI</h3>
-                            <p class="text-muted mb-0">Sou o ChatAI, sou um robô consultor, aponto seus ofensores, os resultados de seus indicadores, ensino processos de trabalho.</p>
-                        </div>
-                    </div>
-                    <!-- Serviço 2 -->
-                    <div class="col-lg-4 col-md-6 text-center">
-                        <div class="mt-5">
-                            <div class="mb-2"><i class="bi-laptop fs-1 text-primary"></i></div>
-                            <h3 class="h4 mb-2">VisuxAI</h3>
-                            <p class="text-muted mb-0">Qualifico, separo e crio pastas para suas imagens dê acordo com seu conteúdo.</p>
-                        </div>
-                    </div>
+              </div>
+              <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
+                <span class="text-xs font-semibold text-slate-400 uppercase">Alerta IA de Estoque</span>
+                <div class="mt-2 flex items-baseline justify-between">
+                  <span class="text-2xl font-bold text-slate-900">5 itens</span>
+                  <span class="text-xs font-semibold text-amber-600 bg-amber-50 px-2 py-0.5 rounded-full">Reposição sugerida</span>
                 </div>
+              </div>
             </div>
-            <br><br><br><br>
-            <div class="container px-4 px-lg-5">
-                <h2 class="text-center mt-0">Robôs sem IA</h2>
-                <hr class="divider" />
-                <div class="row gx-4 gx-lg-5 justify-content-center">
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    <!-- Serviço 1 -->
-                    <div class="col-lg-4 col-md-6 text-center">
-                        <div class="mt-5">
-                            <div class="mb-2">
-                                <!--<i class="bi-laptop fs-1 text-primary"></i>-->
-                                <img src="assets\img\gps.png" alt="Robô WhatsApp" class="img-fluid fs-1 text-primary" height="50px" width="50px">
-                            </div>
-                            <h3 class="h4 mb-2">Buscar latitude e longitude pelo endereço</h3>
-                            <p class="text-muted mb-0">Encontre latitude e longitude a partir de qualquer endereço.</p>
-                            <a class="btn btn-primary btn-xl" target="_blank" href="https://roboseiaparaempresas.github.io/buscar-latitude-e-longitude-pelo-endereco.html">Saiba mais</a>
-                        </div>
-                    </div>
-                    <!-- Serviço 2 -->
-                    <div class="col-lg-4 col-md-6 text-center">
-                        <div class="mt-5">
-                            <!--<div class="mb-2"><i class="bi-laptop fs-1 text-primary"></i></div>-->
-                             <div class="mb-2">
-                                <!--<i class="bi-laptop fs-1 text-primary"></i>-->
-                                <img src="assets\img\img_drop2.png" alt="Robô WhatsApp" class="img-fluid fs-1 text-primary" height="50px" width="50px">
-                                
-                            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-                            <h3 class="h4 mb-2">Excluir fotos repetidas no pc</h3>
-                            <p class="text-muted mb-0">Nosso robô identifica automaticamente fotos duplicadas.</p>
-                            <a class="btn btn-primary btn-xl" target="_blank" href="https://roboseiaparaempresas.github.io/excluir-fotos-repetidas-no-pc.html">Saiba mais</a>
-                        </div>
-                    </div>
+  <!-- SEGMENTOS ATENDIDOS -->
+  <section id="segmentos" class="py-20 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Segmentos Atendidos</span>
+        <h2 class="mt-2 text-3xl font-bold text-slate-900">Soluções sob medida para o seu negócio</h2>
+      </div>
 
-                    <!-- Serviço 3 -->
-                    <div class="col-lg-4 col-md-6 text-center">
-                        <div class="mt-5">
-                            <!--<div class="mb-2"><i class="bi-laptop fs-1 text-primary"></i></div>-->
-                            <div class="mb-2">
-                                <!--<i class="bi-laptop fs-1 text-primary"></i>-->
-                                <img src="assets\img\img_drop2.png" alt="Robô WhatsApp" class="img-fluid fs-1 text-primary" height="50px" width="50px">
-                            </div>
-
-                            
-                            <h3 class="h4 mb-2">Extrair texto de imagem</h3>
-                            <p class="text-muted mb-0">Evite digitação manual! O robô transforma o conteúdo visual em texto editável e estruturado.</p>
-                            <a class="btn btn-primary btn-xl" target="_blank" href="https://roboseiaparaempresas.github.io/extrair-texto-de-imagem.html">Saiba mais</a>
-                        </div>
-                    </div>
-
-                    <!-- Serviço 3 -->
-                    <div class="col-lg-4 col-md-6 text-center">
-                        <div class="mt-5">
-                            <div class="mb-2">
-                                <!--<i class="bi-laptop fs-1 text-primary"></i>-->
-                                <img src="assets\img\excel.png" alt="Robô WhatsApp" class="img-fluid fs-1 text-primary" height="40px" width="40px">
-                            </div>
-                            <h3 class="h4 mb-2">Planilhas automatizadas excel</h3>
-                            <p class="text-muted mb-0">Gera resultados com base em planilhas, arquivos de texto, banco de dados.</p>
-                            <a class="btn btn-primary btn-xl" target="_blank" href="https://roboseiaparaempresas.github.io/planilhas-automatizadas-excel.html">Saiba mais</a>
-                        </div>
-                    </div>
-
-                     <!-- Serviço 3 -->
-                    <div class="col-lg-4 col-md-6 text-center">
-                        <div class="mt-5">
-                            <!--<div class="mb-2"><i class="bi-laptop fs-1 text-primary"></i></div>-->
-                            <div class="mb-2">
-                                <!--<i class="bi-laptop fs-1 text-primary"></i>-->
-                                <img src="assets\img\browser.png" alt="Robô WhatsApp" class="img-fluid fs-1 text-primary" height="50px" width="50px">
-                            </div>
-
-                            
-                            <h3 class="h4 mb-2">Extrair dados de um site para o excel</h3>
-                            <p class="text-muted mb-0">Busca dados em navegadores e gera informação no excel ou aplicativos como Power Bi, Streamlit.</p>
-                            <a class="btn btn-primary btn-xl" target="_blank" href="https://roboseiaparaempresas.github.io/extrair-dados-de-um-site-para-o-excel.html">Saiba mais</a>
-                        </div>
-                    </div>
-
-                    <!-- Serviço 4 -->
-                    <div class="col-lg-4 col-md-6 text-center">
-                        <div class="mt-5">
-                            <!--<div class="mb-2"><i class="bi-laptop fs-1 text-primary"></i></div>-->
-                            <div class="mb-2">
-                                <!--<i class="bi-laptop fs-1 text-primary"></i>-->
-                                <img src="assets\img\telegram.png" alt="Robô WhatsApp" class="img-fluid fs-1 text-primary" height="60px" width="60px">
-                            </div>
-                            <h3 class="h4 mb-2">Robô Telegram</h3>
-                            <p class="text-muted mb-0">É uma solução automatizada desenvolvida para integrar e dinamizar a comunicação em grupos do Telegram.</p>
-                            <a class="btn btn-primary btn-xl" target="_blank" href="https://roboseiaparaempresas.github.io/robo-telegram.html">Saiba mais</a>
-                            <!--<a class="btn btn-primary btn-xl" target="_blank" href="https://roboseiaparaempresas.github.io/robo-telegram.html">Saiba mais</a>-->
-                        </div>
-                    </div>
-                     <!-- Serviço 4 -->
-                    <div class="col-lg-4 col-md-6 text-center">
-                        <div class="mt-5">
-                            <!--<div class="mb-2"><i class="bi-laptop fs-1 text-primary"></i></div>-->
-                             <div class="mb-2">
-                                <!--<i class="bi-laptop fs-1 text-primary"></i>-->
-                                <img src="assets\img\ws2.png" alt="Robô WhatsApp" class="img-fluid fs-1 text-primary" height="70px" width="70px">
-                                
-                            </div>
-                           
-                            
-                            <h3 class="h4 mb-2">Robô Whatsapp</h3>
-                            <p class="text-muted mb-0">Envia mensagens automáticas via WhatsApp para todos os números listados em um arquivo.(planilha excel)</p>
-                         <a class="btn btn-primary btn-xl" target="_blank" href="https://roboseiaparaempresas.github.io/robo-whatsapp.html">Saiba mais</a>
-                        </div>
-                    </div>
-                     <!-- Serviço 4 -->
-                    <div class="col-lg-4 col-md-6 text-center">
-
-                        
-                        <div class="mt-5">
-                            
-                            <div class="mb-2">
-                                <!--<i class="bi-laptop fs-1 text-primary"></i>-->
-                                <img src="assets\img\monitorando_pasta.png" alt="Robô WhatsApp" class="img-fluid fs-1 text-primary" height="80px" width="80px">
-                            </div>
-                            <h3 class="h4 mb-2">SnifferFiles</h3>
-                            <p class="text-muted mb-0">Monitora em tempo real atividades em diretórios Windows.</p>
-                        </div>
-                    </div>
-
-                     <!-- Serviço 4 -->
-                    <div class="col-lg-4 col-md-6 text-center">
-                        <div class="mt-5">
-                           
-                            <div class="mb-2">
-                                <!--<i class="bi-laptop fs-1 text-primary"></i>-->
-                                <img src="assets\img\arquivo_pesado.png" alt="Robô WhatsApp" class="img-fluid fs-1 text-primary" height="100px" width="100px">
-                            </div>
-                            <h3 class="h4 mb-2">Abrir arquivos pesados rapidamente no pc</h3>
-                            <p class="text-muted mb-0">Acessa e trata arquivos com mais de 7gb.Útil quando nenhum aplicativo consegue abrir arquivos pesados.</p>
-                             <a class="btn btn-primary btn-xl" target="_blank" href="https://roboseiaparaempresas.github.io/abrir-arquivos-pesados-rapidamente-no-pc.html">Saiba mais</a>
-                        
-                        
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6 text-center">
-                        <div class="mt-5">
-                           
-                            <div class="mb-2">
-                                <!--<i class="bi-laptop fs-1 text-primary"></i>-->
-                                <img src="assets\img\epi.png" alt="Detecção de epi telecom" class="img-fluid fs-1 text-primary" height="100px" width="100px">
-                            </div>
-                            <h3 class="h4 mb-2">Detecção de EPI para telecom</h3>
-                            <p class="text-muted mb-0">Automação inteligente para identificar capacete, escada, cone, caneta medidora e linha de vida nas imagens dos seus técnicos.</p>
-                             <a class="btn btn-primary btn-xl" target="_blank" href="https://roboseiaparaempresas.github.io/deteccao-de-epi-telecom.html">Saiba mais</a>
-                        
-                        
-                        </div>
-                    </div>
-
-
-                </div>
-            </div>
-        </section>
-        
-        <!-- Call to action-->
-        <section class="page-section bg-dark text-white">
-            <div class="container px-4 px-lg-5 text-center">
-                
-            </div>
-        </section>
-        <!-- Contact-->
-        <section class="page-section" id="contact">
-            <div class="container px-4 px-lg-5">
-                <div class="row gx-4 gx-lg-5 justify-content-center">
-                    <div class="col-lg-8 col-xl-6 text-center">
-                        <h2 class="mt-0">Entre em contato</h2>
-                        <hr class="divider" />
-                       
-                    </div>
-                </div>
-               
-                <div class="row gx-4 gx-lg-5 justify-content-center">
-                    <div class="col-lg-4 text-center mb-5 mb-lg-0">
-                        <i class="bi-phone fs-2 mb-3 text-muted"></i>
-                        <div>+55(041) 99739-3020</div>
-                        <br><br>
-                        <h4 class="mt-0">Mensagem pelo WatsApp:</h4>
-                         <div class="mb-2">
-                                <!--<i class="bi-laptop fs-1 text-primary"></i>-->
-                                <img src="assets\img\ws.png" alt="Robô WhatsApp" class="img-fluid fs-1 text-primary" height="80px" width="80px">
-                                <a class="navbar-brand" target="_blank"  href="https://api.whatsapp.com/send/?phone=4197393020&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es+sobre+o+produto&type=phone_number&app_absent=0">Clique aqui para enviar do celular.</a>
-                          
-                        </div>
-
-                        <div class="mb-2">
-                                <!--<i class="bi-laptop fs-1 text-primary"></i>-->
-                                <img src="assets\img\ws_web.png" alt="Robô WhatsApp" class="img-fluid fs-1 text-primary" height="35px" width="35px">
-                                <a class="navbar-brand" target="_blank"  href="https://web.whatsapp.com/send/?phone=5541997393020&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es+sobre+o+produto&type=phone_number&app_absent=0">Clique aqui para enviar do computador.</a>
-                        </div>
-
-                        
-                                                                 <!--https://api.whatsapp.com/send/?phone=5541997393020&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es+sobre+o+produto&type=phone_number&app_absent=0-->
-                        <br><br><br><br>                                        <!--https://web.whatsapp.com/send/?phone=5541997393020&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es+sobre+o+produto&type=phone_number&app_absent=0-->
-                        <p class="text-muted mb-0">Curitiba,PR,Brasil.</p>
-                        
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- Footer-->
-        <footer class="bg-light py-5">
-            <div class="container px-4 px-lg-5"><div class="small text-center text-muted">Copyright &copy; 2025 - Intellect IA</div></div>
-        </footer>
-        <!-- Bootstrap core JS-->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- SimpleLightbox plugin JS-->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.js"></script>
-        <!-- Core theme JS-->
-        <script src="js/scripts.js"></script>
-        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
-        <!-- * *                               SB Forms JS                               * *-->
-        <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
-        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
-        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
-    </body>
-</html>
+      <div class="mt-12 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+        <!-- Cards de Segmentos -->
+        <div class="group p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-600 hover:bg-blue-600 hover:text-white transition-all duration-300 text-center cursor-pointer">
+          <i data-lucide="croissant" class="w-8 h-8 mx-auto text-blue-600 group-hover:text-white transition"></i>
+          <h3 class="mt-3 font-semibold text-sm">Padarias</h3>
+        </div>
